@@ -8,8 +8,10 @@
 3. 上传公钥: 
 ```bash
 # Windows用户运行：
+adb root
 adb -s <ip地址>:5555 push %USERPROFILE%\.android\adbkey.pub /data/misc/adb/adb_keys
 # Linux用户运行:
+adb root
 adb -s <ip地址>:5555 push ~/.android/adbkey.pub /data/misc/adb/adb_keys
 ```
 4. 启用adb授权验证:  
