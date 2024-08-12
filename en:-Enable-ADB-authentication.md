@@ -6,6 +6,7 @@ Follow these steps to enable ADB authentication:
 2. Connect to your container by `adb connect <ip>:<port>`.
 3. Upload adb public key:
 ```bash
+adb root
 # For Windows users
 adb push %USERPROFILE%\.android\adbkey.pub /data/misc/adb/adb_keys
 # For Linux users
