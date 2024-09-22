@@ -17,3 +17,7 @@ adb push ~/.android/adbkey.pub /data/misc/adb/adb_keys
 docker run -d ... ro.adb.secure=1
 # docker-compose user, uncomment line 25, then recreate container.
 ```
+`LineageOS` build user, copy adb public key to `/data/misc/adb/adb_keys`, then restart container.
+```bash
+sudo docker cp ~/.android/adbkey.pub <containername>:/data/misc/adb/adb_keys
+```
