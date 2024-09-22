@@ -21,3 +21,7 @@ adb -s <ip地址>:5555 push ~/.android/adbkey.pub /data/misc/adb/adb_keys
 docker run -d ... ro.adb.secure=1
 # 使用docker-compose的用户在docker-compose.yml的command数组中取消注释 ro.adb.secure=1 行，随后docker-compose restart即可。
 ```
+如果你使用`LineageOS版`，只需要将公钥复制到`/data/misc/adb/adb_keys`后重启容器即可。
+```bash
+sudo docker cp ~/.android/adbkey.pub <容器名>:/data/misc/adb/adb_keys
+```
