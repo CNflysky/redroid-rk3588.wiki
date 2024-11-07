@@ -2,15 +2,9 @@
 
 首次启动Redroid后，你会发现无法登录使用谷歌商店，提示未通过Google Play保护机制认证。你可以通过以下方式自助注册以通过认证：
 
-1. 通过 `adb connect` 命令远程连接到Redroid容器的ADB后执行：
-
+1. 在宿主机执行：
 ```bash
-# 切换adb守护进程至root
-adb root
-# 打开Redroid容器的Shell控制台
-adb shell
-# 在控制台中执行以下命令获取Google 服务框架 Android ID
-sqlite3 /data/user/$(cmd activity get-current-user)/*/*/gservices.db \
+sudo sqlite3 ~/redroid-data/data/com.google.android.gsf/databases/gservices.db \
     "select * from main where name = \"android_id\";"
 ```
 
