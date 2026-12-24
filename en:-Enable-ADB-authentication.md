@@ -3,5 +3,5 @@ In default container setup, the adb authentication(a.k.a "Allow Adb debugging" w
 **YOU SHOULD NEVER EXPOSE ADB PORT TO PUBLIC NETWORK WITHOUT ADB AUTHENTICATION ENABLED.** Not even under the gunpoint.  
 Copy adb public key to `/data/misc/adb/adb_keys`, then restart container to enable adb authentication:
 ```bash
-sudo docker cp ~/.android/adbkey.pub <containername>:/data/misc/adb/adb_keys
+sudo cp ~/.android/adbkey.pub <data_dir>/misc/adb/adb_keys
 ```
