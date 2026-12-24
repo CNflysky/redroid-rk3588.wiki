@@ -4,5 +4,5 @@
 
 将公钥复制到`/data/misc/adb/adb_keys`后重启容器即可开启adb验证：
 ```bash
-sudo docker cp ~/.android/adbkey.pub <容器名>:/data/misc/adb/adb_keys
+sudo cp ~/.android/adbkey.pub <容器的data目录>/misc/adb/adb_keys
 ```
